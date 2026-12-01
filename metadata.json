@@ -1,0 +1,6 @@
+{
+  "name": "The Beast Texture",
+  "description": "Industrial procedural texture and pixel studio featuring paint tools, procedural metal, stone, glowing, and curl gravure generators, live math graph visualizers, post-processing, and PNG/WebP export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
